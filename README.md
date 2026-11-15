@@ -3,7 +3,7 @@
 A Data Mining / Machine Learning project that predicts whether a student will
 **PASS** or **FAIL** based on historical academic and behavioural data, so
 that educational institutions can identify at-risk students early and offer
-timely interventions (remedial classes, counselling, mentorship, etc.).
+timely interventions (remedial classes, counselling, mentorship, etc.
 
 ## Problem
 
@@ -94,4 +94,4 @@ a full discussion of these results.
 
 ## Author
 
-Data Mining course project — [add your name / student ID here]
+Data Mining course project — Victor ochieng- sochvi2511
